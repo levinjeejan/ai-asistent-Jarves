@@ -1,0 +1,9 @@
+sounddevice
+soundfile
+Pillow
+edge-tts
+vosk
+groq
+python-dotenv
+requests
+SpeechRecognition
