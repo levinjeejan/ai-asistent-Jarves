@@ -1,12 +1,23 @@
-# AI-Assistant-for-Computer
-You can run this program in your computer and talk with the AI more easily with a GUI.
+# AI Assistant for Computer
 
-You have to put the API Key in the .env file.
-You can change the voice as you wish from voice_player.py.
-You can change the prompt, from gemini.py to customize it.
-You can change the stt from voice_recognition.py(as vosk or speec_recognition that's your choice).
-You can change the face.png and you can put your own design to feel like it's yours.
-You have to run program in main.py
+A Python desktop voice-assistant prototype with a graphical interface, speech recognition, text-to-speech, and Groq-powered AI responses. The code is organized into `main.py`, `groq_ai.py`, `recognition.py`, `speech_to_text.py`, and `voice_player.py`.
 
-If you have any problem or question, you can tell me this from my YouTube channel (@FatihMakes)
-Have fun!
+## Setup
+
+Requirements: Python and the packages listed in `requirements.txt`.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+Configure the required AI service credential locally before running the assistant. Keep credentials out of source control.
+
+## Run
+
+```bash
+python main.py
+```
+
+The speech-recognition and voice playback behavior can be adjusted in their corresponding modules. `face.png` is the assistant's image asset, and the repository includes a Vosk model directory for offline speech-recognition experiments.
